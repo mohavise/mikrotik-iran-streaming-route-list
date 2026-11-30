@@ -124,17 +124,12 @@ https://auth.tv.ir/
 https://auth.tva.ir/
 https://beta.dev.namava.ir/
 https://blog.aparat.com/
-https://blog.aparatkids.com/
-https://blog.filimo.com/
 https://blog.sabavision.com/
-https://blog2.filimo.com/
 https://bms.dev.namava.ir/
 https://cdn.anten.ir/
 https://cdn.aparat.com/
 https://cdn.aparatkids.com/
 https://cdn.asset.aparat.com/
-https://cdn.asset.aparatkids.com/
-https://cdn.asset.filimo.com/
 https://cdn.asset2.aparat.com/
 https://cdn.filimo.com/
 https://cdn.ifilmtv.ir/
@@ -272,7 +267,6 @@ https://edge.televika.com/
 https://edge.telewebion.com/
 https://edge.tv.ir/
 https://edge.tva.ir/
-https://email.mg.filimo.com/
 https://en.ifilmtv.ir/
 https://entertainment-api.anten.ir/
 https://event.anten.ir/
@@ -319,7 +313,6 @@ https://gateway.telewebion.com/
 https://gateway.tv.ir/
 https://gateway.tva.ir/
 https://help.aparat.com/
-https://help.filimo.com/
 https://i.namava.ir/
 https://ifilmtv.ir/
 https://image.anten.ir/
@@ -384,11 +377,8 @@ https://income.aparat.com/
 https://irib.ir/
 https://job.sabaidea.com/
 https://kids.mp4.ir/
-https://landing.aparatkids.com/
 https://lenz.ir/
 https://link-s2g.aparat.com/
-https://link-s2g.aparatkids.com/
-https://link-s2g.filimo.com/
 https://link.aparat.com/
 https://links.emails.aparat.com/
 https://live.anten.ir/
@@ -557,8 +547,6 @@ https://player.tva.ir/
 https://push.namava.ir/
 https://q.namava.ir/
 https://qa.aparat.com/
-https://qa.filimo.com/
-https://quiz.filimo.com/
 https://rbstm1.namava.ir/
 https://rbstm10.namava.ir/
 https://rbstm2.namava.ir/
@@ -618,7 +606,6 @@ https://search.telewebion.com/
 https://search.tv.ir/
 https://search.tva.ir/
 https://shabakema.com/
-https://shot.filimo.com/
 https://socket.anten.ir/
 https://sqlmon.namava.ir/
 https://stage1.dev.namava.ir/
@@ -723,8 +710,6 @@ https://stream.tv.ir/
 https://stream.tva.ir/
 https://streaming.imvbox.com/
 https://support.aparat.com/
-https://support.aparatkids.com/
-https://support.filimo.com/
 https://support.namava.ir/
 https://tabriz.asset.aparat.com/
 https://talk.namava.ir/
@@ -840,7 +825,6 @@ https://www.rbstm9.namava.ir/
 https://www.sabaidea.com/
 https://www.sabavision.com/
 https://www.shabakema.com/
-https://www.shot.filimo.com/
 https://www.sqlmon.namava.ir/
 https://www.support.namava.ir/
 https://www.tamasha.com/
