@@ -419,7 +419,6 @@ https://m.televika.com/
 https://m.telewebion.com/
 https://m.tv.ir/
 https://m.tva.ir/
-https://mail.anten.ir/
 https://media.anten.ir/
 https://media.aparat.com/
 https://media.aparatkids.com/
@@ -458,10 +457,10 @@ https://mobile.televika.com/
 https://mobile.telewebion.com/
 https://mobile.tv.ir/
 https://mobile.tva.ir/
-https://monazereh.anten.ir/
 https://mp4.ir/
 https://namasha.com/
 https://namava.ir/
+https://new.imvbox.com/
 https://payment.anten.ir/
 https://payment.aparat.com/
 https://payment.aparatkids.com/
@@ -539,7 +538,6 @@ https://s.televika.com/
 https://s.telewebion.com/
 https://s.tv.ir/
 https://s.tva.ir/
-https://s1-arvan-edge.anten.ir/
 https://s44.namasha.com/
 https://s45.namasha.com/
 https://s47.namasha.com/
@@ -667,10 +665,8 @@ https://stream.telewebion.com/
 https://stream.tv.ir/
 https://stream.tva.ir/
 https://tamasha.com/
-https://tehran01.shatel.edge.anten.ir/
 https://televika.com/
 https://telewebion.com/
-https://tools.anten.ir/
 https://tv.anten.ir/
 https://tv.aparat.com/
 https://tv.aparatkids.com/
@@ -749,6 +745,7 @@ https://vod.televika.com/
 https://vod.telewebion.com/
 https://vod.tv.ir/
 https://vod.tva.ir/
+https://website-staging.imvbox.com/
 https://www.anten.ir/
 https://www.aparat.com/
 https://www.aparatkids.com/
@@ -760,6 +757,7 @@ https://www.lenz.ir/
 https://www.mp4.ir/
 https://www.namasha.com/
 https://www.namava.ir/
+https://www.new.imvbox.com/
 https://www.sabaidea.com/
 https://www.sabavision.com/
 https://www.shabakema.com/
