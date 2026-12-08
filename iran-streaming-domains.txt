@@ -217,6 +217,12 @@ dl.televika.com
 dl.telewebion.com
 dl.tv.ir
 dl.tva.ir
+dl10.mp4.ir
+dl11.mp4.ir
+dl12.mp4.ir
+dl15.mp4.ir
+dl16.mp4.ir
+dl24.mp4.ir
 download.anten.ir
 download.aparat.com
 download.aparatkids.com
@@ -419,6 +425,8 @@ m.televika.com
 m.telewebion.com
 m.tv.ir
 m.tva.ir
+mail.anten.ir
+mail.mp4.ir
 media.anten.ir
 media.aparat.com
 media.aparatkids.com
@@ -457,6 +465,7 @@ mobile.televika.com
 mobile.telewebion.com
 mobile.tv.ir
 mobile.tva.ir
+monazereh.anten.ir
 mp4.ir
 namasha.com
 namava.ir
@@ -538,6 +547,7 @@ s.televika.com
 s.telewebion.com
 s.tv.ir
 s.tva.ir
+s1-arvan-edge.anten.ir
 s44.namasha.com
 s45.namasha.com
 s47.namasha.com
@@ -664,9 +674,12 @@ stream.televika.com
 stream.telewebion.com
 stream.tv.ir
 stream.tva.ir
+streaming.imvbox.com
 tamasha.com
+tehran01.shatel.edge.anten.ir
 televika.com
 telewebion.com
+tools.anten.ir
 tv.anten.ir
 tv.aparat.com
 tv.aparatkids.com
@@ -745,7 +758,6 @@ vod.televika.com
 vod.telewebion.com
 vod.tv.ir
 vod.tva.ir
-website-staging.imvbox.com
 www.anten.ir
 www.aparat.com
 www.aparatkids.com
@@ -757,7 +769,6 @@ www.lenz.ir
 www.mp4.ir
 www.namasha.com
 www.namava.ir
-www.new.imvbox.com
 www.sabaidea.com
 www.sabavision.com
 www.shabakema.com
