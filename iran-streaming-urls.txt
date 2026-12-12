@@ -120,7 +120,9 @@ https://auth.televika.com/
 https://auth.telewebion.com/
 https://auth.tv.ir/
 https://auth.tva.ir/
+https://blog.aparat.com/
 https://blog.sabavision.com/
+https://cafe.sabaidea.com/
 https://cdn.anten.ir/
 https://cdn.aparat.com/
 https://cdn.aparatkids.com/
@@ -255,6 +257,7 @@ https://edge.televika.com/
 https://edge.telewebion.com/
 https://edge.tv.ir/
 https://edge.tva.ir/
+https://edu.sabaidea.com/
 https://en.ifilmtv.ir/
 https://entertainment-api.anten.ir/
 https://event.anten.ir/
@@ -278,6 +281,7 @@ https://event.tv.ir/
 https://event.tva.ir/
 https://fa.ifilmtv.ir/
 https://fa2.ifilmtv.ir/
+https://fifa2022.sabaidea.com/
 https://filimo.com/
 https://gateway.anten.ir/
 https://gateway.aparat.com/
@@ -458,9 +462,11 @@ https://mobile.telewebion.com/
 https://mobile.tv.ir/
 https://mobile.tva.ir/
 https://mp4.ir/
+https://my.sabaidea.com/
 https://namasha.com/
 https://namava.ir/
 https://new.imvbox.com/
+https://orbit.sabaidea.com/
 https://payment.anten.ir/
 https://payment.aparat.com/
 https://payment.aparatkids.com/
@@ -708,6 +714,7 @@ https://upload.televika.com/
 https://upload.telewebion.com/
 https://upload.tv.ir/
 https://upload.tva.ir/
+https://v2.sabaidea.com/
 https://video.anten.ir/
 https://video.aparat.com/
 https://video.aparatkids.com/
@@ -746,6 +753,9 @@ https://vod.televika.com/
 https://vod.telewebion.com/
 https://vod.tv.ir/
 https://vod.tva.ir/
+https://website-staging.imvbox.com/
+https://worldcup2018.sabaidea.com/
+https://worldcup2022.sabaidea.com/
 https://www.anten.ir/
 https://www.aparat.com/
 https://www.aparatkids.com/
@@ -757,6 +767,7 @@ https://www.lenz.ir/
 https://www.mp4.ir/
 https://www.namasha.com/
 https://www.namava.ir/
+https://www.new.imvbox.com/
 https://www.sabaidea.com/
 https://www.sabavision.com/
 https://www.shabakema.com/
