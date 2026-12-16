@@ -120,12 +120,10 @@ auth.televika.com
 auth.telewebion.com
 auth.tv.ir
 auth.tva.ir
-blog.aparatkids.com
 blog.sabavision.com
 cdn.anten.ir
 cdn.aparat.com
 cdn.aparatkids.com
-cdn.asset.aparatkids.com
 cdn.filimo.com
 cdn.ifilmtv.ir
 cdn.imvbox.com
@@ -362,9 +360,7 @@ imvbox.com
 irib.ir
 job.sabaidea.com
 kids.mp4.ir
-landing.aparatkids.com
 lenz.ir
-link-s2g.aparatkids.com
 live.anten.ir
 live.aparat.com
 live.aparatkids.com
@@ -423,7 +419,6 @@ m.televika.com
 m.telewebion.com
 m.tv.ir
 m.tva.ir
-mail.anten.ir
 media.anten.ir
 media.aparat.com
 media.aparatkids.com
@@ -462,7 +457,6 @@ mobile.televika.com
 mobile.telewebion.com
 mobile.tv.ir
 mobile.tva.ir
-monazereh.anten.ir
 mp4.ir
 namasha.com
 namava.ir
@@ -544,13 +538,6 @@ s.televika.com
 s.telewebion.com
 s.tv.ir
 s.tva.ir
-s1-arvan-edge.anten.ir
-s44.namasha.com
-s45.namasha.com
-s47.namasha.com
-s50.namasha.com
-s51.namasha.com
-s52.namasha.com
 sabaidea.com
 sabavision.com
 search.anten.ir
@@ -651,7 +638,6 @@ static3.televika.com
 static3.telewebion.com
 static3.tv.ir
 static3.tva.ir
-stats.namasha.com
 stream.anten.ir
 stream.aparat.com
 stream.aparatkids.com
@@ -672,12 +658,9 @@ stream.telewebion.com
 stream.tv.ir
 stream.tva.ir
 streaming.imvbox.com
-support.aparatkids.com
 tamasha.com
-tehran01.shatel.edge.anten.ir
 televika.com
 telewebion.com
-tools.anten.ir
 tv.anten.ir
 tv.aparat.com
 tv.aparatkids.com
