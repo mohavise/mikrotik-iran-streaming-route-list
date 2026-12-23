@@ -538,12 +538,6 @@ https://s.televika.com/
 https://s.telewebion.com/
 https://s.tv.ir/
 https://s.tva.ir/
-https://s44.namasha.com/
-https://s45.namasha.com/
-https://s47.namasha.com/
-https://s50.namasha.com/
-https://s51.namasha.com/
-https://s52.namasha.com/
 https://sabaidea.com/
 https://sabavision.com/
 https://search.anten.ir/
@@ -644,7 +638,6 @@ https://static3.televika.com/
 https://static3.telewebion.com/
 https://static3.tv.ir/
 https://static3.tva.ir/
-https://stats.namasha.com/
 https://stream.anten.ir/
 https://stream.aparat.com/
 https://stream.aparatkids.com/
