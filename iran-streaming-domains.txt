@@ -120,10 +120,16 @@ auth.televika.com
 auth.telewebion.com
 auth.tv.ir
 auth.tva.ir
+blog.aparat.com
+blog.aparatkids.com
+blog.filimo.com
 blog.sabavision.com
+blog2.filimo.com
 cdn.anten.ir
 cdn.aparat.com
 cdn.aparatkids.com
+cdn.asset.aparatkids.com
+cdn.asset.filimo.com
 cdn.filimo.com
 cdn.ifilmtv.ir
 cdn.imvbox.com
@@ -255,6 +261,7 @@ edge.televika.com
 edge.telewebion.com
 edge.tv.ir
 edge.tva.ir
+email.mg.filimo.com
 en.ifilmtv.ir
 entertainment-api.anten.ir
 event.anten.ir
@@ -298,6 +305,7 @@ gateway.televika.com
 gateway.telewebion.com
 gateway.tv.ir
 gateway.tva.ir
+help.filimo.com
 ifilmtv.ir
 image.anten.ir
 image.aparat.com
@@ -360,7 +368,10 @@ imvbox.com
 irib.ir
 job.sabaidea.com
 kids.mp4.ir
+landing.aparatkids.com
 lenz.ir
+link-s2g.aparatkids.com
+link-s2g.filimo.com
 live.anten.ir
 live.aparat.com
 live.aparatkids.com
@@ -519,6 +530,8 @@ player.televika.com
 player.telewebion.com
 player.tv.ir
 player.tva.ir
+qa.filimo.com
+quiz.filimo.com
 s.anten.ir
 s.aparat.com
 s.aparatkids.com
@@ -538,13 +551,6 @@ s.televika.com
 s.telewebion.com
 s.tv.ir
 s.tva.ir
-s43.namasha.com
-s44.namasha.com
-s45.namasha.com
-s47.namasha.com
-s50.namasha.com
-s51.namasha.com
-s52.namasha.com
 sabaidea.com
 sabavision.com
 search.anten.ir
@@ -567,10 +573,12 @@ search.telewebion.com
 search.tv.ir
 search.tva.ir
 shabakema.com
+shot.filimo.com
 socket.anten.ir
 static.anten.ir
 static.aparat.com
 static.aparatkids.com
+static.cdn.asset.aparat.com
 static.cdn.asset.filimo.com
 static.filimo.com
 static.ifilmtv.ir
@@ -645,7 +653,6 @@ static3.televika.com
 static3.telewebion.com
 static3.tv.ir
 static3.tva.ir
-stats.namasha.com
 stream.anten.ir
 stream.aparat.com
 stream.aparatkids.com
@@ -666,6 +673,8 @@ stream.telewebion.com
 stream.tv.ir
 stream.tva.ir
 streaming.imvbox.com
+support.aparatkids.com
+support.filimo.com
 tamasha.com
 televika.com
 telewebion.com
@@ -761,6 +770,7 @@ www.namava.ir
 www.sabaidea.com
 www.sabavision.com
 www.shabakema.com
+www.shot.filimo.com
 www.tamasha.com
 www.televika.com
 www.telewebion.com
