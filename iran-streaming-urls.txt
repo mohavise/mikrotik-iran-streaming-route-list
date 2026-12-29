@@ -217,6 +217,12 @@ https://dl.televika.com/
 https://dl.telewebion.com/
 https://dl.tv.ir/
 https://dl.tva.ir/
+https://dl10.mp4.ir/
+https://dl11.mp4.ir/
+https://dl12.mp4.ir/
+https://dl15.mp4.ir/
+https://dl16.mp4.ir/
+https://dl24.mp4.ir/
 https://download.anten.ir/
 https://download.aparat.com/
 https://download.aparatkids.com/
@@ -419,6 +425,7 @@ https://m.televika.com/
 https://m.telewebion.com/
 https://m.tv.ir/
 https://m.tva.ir/
+https://mail.mp4.ir/
 https://media.anten.ir/
 https://media.aparat.com/
 https://media.aparatkids.com/
@@ -538,6 +545,12 @@ https://s.televika.com/
 https://s.telewebion.com/
 https://s.tv.ir/
 https://s.tva.ir/
+https://s44.namasha.com/
+https://s45.namasha.com/
+https://s47.namasha.com/
+https://s50.namasha.com/
+https://s51.namasha.com/
+https://s52.namasha.com/
 https://sabaidea.com/
 https://sabavision.com/
 https://search.anten.ir/
@@ -639,6 +652,7 @@ https://static3.televika.com/
 https://static3.telewebion.com/
 https://static3.tv.ir/
 https://static3.tva.ir/
+https://stats.namasha.com/
 https://stream.anten.ir/
 https://stream.aparat.com/
 https://stream.aparatkids.com/
