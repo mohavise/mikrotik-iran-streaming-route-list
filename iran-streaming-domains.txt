@@ -17,9 +17,6 @@ account.televika.com
 account.telewebion.com
 account.tv.ir
 account.tva.ir
-adc1.irib.ir
-adc2.irib.ir
-adc3.irib.ir
 anten.ir
 aparat.com
 aparatkids.com
@@ -63,9 +60,6 @@ app.telewebion.com
 app.tv.ir
 app.tva.ir
 ar.ifilmtv.ir
-as-v1.tamasha.com
-as-v2.tamasha.com
-as-v5.tamasha.com
 asset.anten.ir
 asset.aparat.com
 asset.aparatkids.com
@@ -127,7 +121,6 @@ auth.tva.ir
 blog.aparat.com
 blog.aparatkids.com
 blog.filimo.com
-blog.sabavision.com
 blog2.filimo.com
 cdn.anten.ir
 cdn.aparat.com
@@ -292,7 +285,6 @@ event.tv.ir
 event.tva.ir
 fa.ifilmtv.ir
 fa2.ifilmtv.ir
-fani-app.irib.ir
 fars.asset.aparat.com
 filimo.com
 gateway.anten.ir
@@ -374,12 +366,9 @@ img.televika.com
 img.telewebion.com
 img.tv.ir
 img.tva.ir
-imrl.arc.irib.ir
 imvbox.com
 income.aparat.com
 irib.ir
-job.sabaidea.com
-kids.mp4.ir
 landing.aparatkids.com
 lenz.ir
 link-s2g.aparat.com
@@ -390,7 +379,6 @@ links.emails.aparat.com
 live.anten.ir
 live.aparat.com
 live.aparatkids.com
-live.cdn.asset.filimo.com
 live.filimo.com
 live.ifilmtv.ir
 live.imvbox.com
@@ -511,7 +499,6 @@ payment.televika.com
 payment.telewebion.com
 payment.tv.ir
 payment.tva.ir
-photos.mp4.ir
 play.anten.ir
 play.aparat.com
 play.aparatkids.com
@@ -574,12 +561,6 @@ s.telewebion.com
 s.tv.ir
 s.tva.ir
 s1-arvan-edge.anten.ir
-s44.namasha.com
-s45.namasha.com
-s47.namasha.com
-s50.namasha.com
-s51.namasha.com
-s52.namasha.com
 sabaidea.com
 sabavision.com
 search.anten.ir
@@ -601,8 +582,6 @@ search.televika.com
 search.telewebion.com
 search.tv.ir
 search.tva.ir
-sepehrapi.irib.ir
-sepehrstb.irib.ir
 shabakema.com
 shot.filimo.com
 socket.anten.ir
@@ -611,7 +590,6 @@ static.aparat.com
 static.aparatkids.com
 static.asset.aparat.com
 static.cdn.asset.aparat.com
-static.cdn.asset.filimo.com
 static.filimo.com
 static.ifilmtv.ir
 static.imvbox.com
@@ -685,7 +663,6 @@ static3.televika.com
 static3.telewebion.com
 static3.tv.ir
 static3.tva.ir
-stats.namasha.com
 stream.anten.ir
 stream.aparat.com
 stream.aparatkids.com
@@ -706,7 +683,6 @@ stream.telewebion.com
 stream.tv.ir
 stream.tva.ir
 streaming.imvbox.com
-stv.irib.ir
 support.aparat.com
 support.aparatkids.com
 support.filimo.com
@@ -715,7 +691,6 @@ tamasha.com
 tehran01.shatel.edge.anten.ir
 televika.com
 telewebion.com
-test.ca.irib.ir
 tools.anten.ir
 tv.anten.ir
 tv.aparat.com
@@ -817,5 +792,3 @@ www.televika.com
 www.telewebion.com
 www.tv.ir
 www.tva.ir
-www.www3.live.irib.ir
-www3.live.irib.ir

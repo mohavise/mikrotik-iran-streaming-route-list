@@ -17,9 +17,6 @@ https://account.televika.com/
 https://account.telewebion.com/
 https://account.tv.ir/
 https://account.tva.ir/
-https://adc1.irib.ir/
-https://adc2.irib.ir/
-https://adc3.irib.ir/
 https://anten.ir/
 https://aparat.com/
 https://aparatkids.com/
@@ -63,9 +60,6 @@ https://app.telewebion.com/
 https://app.tv.ir/
 https://app.tva.ir/
 https://ar.ifilmtv.ir/
-https://as-v1.tamasha.com/
-https://as-v2.tamasha.com/
-https://as-v5.tamasha.com/
 https://asset.anten.ir/
 https://asset.aparat.com/
 https://asset.aparatkids.com/
@@ -127,7 +121,6 @@ https://auth.tva.ir/
 https://blog.aparat.com/
 https://blog.aparatkids.com/
 https://blog.filimo.com/
-https://blog.sabavision.com/
 https://blog2.filimo.com/
 https://cdn.anten.ir/
 https://cdn.aparat.com/
@@ -292,7 +285,6 @@ https://event.tv.ir/
 https://event.tva.ir/
 https://fa.ifilmtv.ir/
 https://fa2.ifilmtv.ir/
-https://fani-app.irib.ir/
 https://fars.asset.aparat.com/
 https://filimo.com/
 https://gateway.anten.ir/
@@ -374,12 +366,9 @@ https://img.televika.com/
 https://img.telewebion.com/
 https://img.tv.ir/
 https://img.tva.ir/
-https://imrl.arc.irib.ir/
 https://imvbox.com/
 https://income.aparat.com/
 https://irib.ir/
-https://job.sabaidea.com/
-https://kids.mp4.ir/
 https://landing.aparatkids.com/
 https://lenz.ir/
 https://link-s2g.aparat.com/
@@ -390,7 +379,6 @@ https://links.emails.aparat.com/
 https://live.anten.ir/
 https://live.aparat.com/
 https://live.aparatkids.com/
-https://live.cdn.asset.filimo.com/
 https://live.filimo.com/
 https://live.ifilmtv.ir/
 https://live.imvbox.com/
@@ -511,7 +499,6 @@ https://payment.televika.com/
 https://payment.telewebion.com/
 https://payment.tv.ir/
 https://payment.tva.ir/
-https://photos.mp4.ir/
 https://play.anten.ir/
 https://play.aparat.com/
 https://play.aparatkids.com/
@@ -574,12 +561,6 @@ https://s.telewebion.com/
 https://s.tv.ir/
 https://s.tva.ir/
 https://s1-arvan-edge.anten.ir/
-https://s44.namasha.com/
-https://s45.namasha.com/
-https://s47.namasha.com/
-https://s50.namasha.com/
-https://s51.namasha.com/
-https://s52.namasha.com/
 https://sabaidea.com/
 https://sabavision.com/
 https://search.anten.ir/
@@ -601,8 +582,6 @@ https://search.televika.com/
 https://search.telewebion.com/
 https://search.tv.ir/
 https://search.tva.ir/
-https://sepehrapi.irib.ir/
-https://sepehrstb.irib.ir/
 https://shabakema.com/
 https://shot.filimo.com/
 https://socket.anten.ir/
@@ -611,7 +590,6 @@ https://static.aparat.com/
 https://static.aparatkids.com/
 https://static.asset.aparat.com/
 https://static.cdn.asset.aparat.com/
-https://static.cdn.asset.filimo.com/
 https://static.filimo.com/
 https://static.ifilmtv.ir/
 https://static.imvbox.com/
@@ -685,7 +663,6 @@ https://static3.televika.com/
 https://static3.telewebion.com/
 https://static3.tv.ir/
 https://static3.tva.ir/
-https://stats.namasha.com/
 https://stream.anten.ir/
 https://stream.aparat.com/
 https://stream.aparatkids.com/
@@ -706,7 +683,6 @@ https://stream.telewebion.com/
 https://stream.tv.ir/
 https://stream.tva.ir/
 https://streaming.imvbox.com/
-https://stv.irib.ir/
 https://support.aparat.com/
 https://support.aparatkids.com/
 https://support.filimo.com/
@@ -715,7 +691,6 @@ https://tamasha.com/
 https://tehran01.shatel.edge.anten.ir/
 https://televika.com/
 https://telewebion.com/
-https://test.ca.irib.ir/
 https://tools.anten.ir/
 https://tv.anten.ir/
 https://tv.aparat.com/
@@ -817,5 +792,3 @@ https://www.televika.com/
 https://www.telewebion.com/
 https://www.tv.ir/
 https://www.tva.ir/
-https://www.www3.live.irib.ir/
-https://www3.live.irib.ir/
